@@ -1,3 +1,5 @@
+Really had fun with this one!
+so this is a...
 # 🏙️ Urban Analytics — Airbnb Market Intelligence
 ## NYC Airbnb Market Analysis — Pricing, Demand & Host Performance (2019)
 
